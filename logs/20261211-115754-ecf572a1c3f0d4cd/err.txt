@@ -28,3 +28,15 @@ Traceback (most recent call last):
     print(sorted(chung))
                  ^^^^^
 NameError: name 'chung' is not defined
+=== #30 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-02i2m_3y\main.py", line 13, in <module>
+    print(sorted(chung))
+                 ^^^^^
+NameError: name 'chung' is not defined
+=== #35 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-mrkh6xmq\main.py", line 13, in <module>
+    print(sorted(chung))
+                 ^^^^^
+NameError: name 'chung' is not defined

@@ -1,0 +1,24 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-01bg9x_5\main.py", line 7, in <module>
+    if b[j][0]<=a[i] and b[j][1]>=a[i]:
+       ~^^^
+IndexError: list index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-kwtud_uw\main.py", line 7, in <module>
+    if b[j][0]<=a[i] and b[j][1]>=a[i]:
+       ~^^^
+IndexError: list index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-za06xdp6\main.py", line 7, in <module>
+    if b[j][0]<=a[i] and b[j][1]>=a[i]:
+       ~^^^
+IndexError: list index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-m983i79l\main.py", line 7, in <module>
+    if b[j][0]<=a[i] and b[j][1]>=a[i]:
+       ~^^^
+IndexError: list index out of range

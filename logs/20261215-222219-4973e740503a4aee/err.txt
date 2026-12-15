@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-ow81_53l\main.py", line 14, in <module>
+    print(check(a,x))
+          ^^^^^^^^^^
+  File "C:\Users\PC\AppData\Local\Temp\py-run-ow81_53l\main.py", line 4, in check
+    for i in range(len(arr)):
+                       ^^^
+NameError: name 'arr' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-b2mpa64q\main.py", line 14, in <module>
+    print(check(a,x))
+          ^^^^^^^^^^
+  File "C:\Users\PC\AppData\Local\Temp\py-run-b2mpa64q\main.py", line 4, in check
+    for i in range(len(arr)):
+                       ^^^
+NameError: name 'arr' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-_bqsa3wp\main.py", line 14, in <module>
+    print(check(a,x))
+          ^^^^^^^^^^
+  File "C:\Users\PC\AppData\Local\Temp\py-run-_bqsa3wp\main.py", line 4, in check
+    for i in range(len(arr)):
+                       ^^^
+NameError: name 'arr' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-ftl10uym\main.py", line 14, in <module>
+    print(check(a,x))
+          ^^^^^^^^^^
+  File "C:\Users\PC\AppData\Local\Temp\py-run-ftl10uym\main.py", line 4, in check
+    for i in range(len(arr)):
+                       ^^^
+NameError: name 'arr' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-ozpf8fyj\main.py", line 14, in <module>
+    print(check(a,x))
+          ^^^^^^^^^^
+  File "C:\Users\PC\AppData\Local\Temp\py-run-ozpf8fyj\main.py", line 4, in check
+    for i in range(len(arr)):
+                       ^^^
+NameError: name 'arr' is not defined

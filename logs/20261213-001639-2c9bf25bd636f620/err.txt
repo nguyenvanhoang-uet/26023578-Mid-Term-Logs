@@ -1,0 +1,66 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-_3iborvm\main.py", line 9, in <module>
+    if a[right]<minval:
+       ~^^^^^^^
+IndexError: list index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-t95c1148\main.py", line 9, in <module>
+    if a[right]<minval:
+       ~^^^^^^^
+IndexError: list index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-5g7mc7mq\main.py", line 9, in <module>
+    if a[right]<minval:
+       ~^^^^^^^
+IndexError: list index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-a3eb1x1g\main.py", line 9, in <module>
+    if a[right]<minval:
+       ~^^^^^^^
+IndexError: list index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-noxcer00\main.py", line 9, in <module>
+    if a[right]<minval:
+       ~^^^^^^^
+IndexError: list index out of range
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-_49tw7ta\main.py", line 9, in <module>
+    if a[right]<minval:
+       ~^^^^^^^
+IndexError: list index out of range
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-fsrghmea\main.py", line 9, in <module>
+    if a[right]<minval:
+       ~^^^^^^^
+IndexError: list index out of range
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-x2cgopdi\main.py", line 9, in <module>
+    if a[right]<minval:
+       ~^^^^^^^
+IndexError: list index out of range
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-hptlrf9r\main.py", line 9, in <module>
+    if a[right]<minval:
+       ~^^^^^^^
+IndexError: list index out of range
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-od7mrxbi\main.py", line 9, in <module>
+    if a[right]<minval:
+       ~^^^^^^^
+IndexError: list index out of range
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-uomijl5d\main.py", line 9, in <module>
+    if a[right]<minval:
+       ~^^^^^^^
+IndexError: list index out of range

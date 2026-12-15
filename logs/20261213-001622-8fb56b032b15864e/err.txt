@@ -1,0 +1,55 @@
+=== #1 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-2qbwnooz\main.py", line 13
+    if a[left]=minval:
+       ^^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #2 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-i4i7i6cz\main.py", line 13
+    if a[left]=minval:
+       ^^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #3 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-7abfp4j9\main.py", line 13
+    if a[left]=minval:
+       ^^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #4 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-0zftl6xu\main.py", line 13
+    if a[left]=minval:
+       ^^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #5 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-f6bb0mr4\main.py", line 13
+    if a[left]=minval:
+       ^^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #6 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-jr7dvbcm\main.py", line 13
+    if a[left]=minval:
+       ^^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #7 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-79wquyhj\main.py", line 13
+    if a[left]=minval:
+       ^^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #8 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-1w8mvc_m\main.py", line 13
+    if a[left]=minval:
+       ^^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #9 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-k06pl2b5\main.py", line 13
+    if a[left]=minval:
+       ^^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #10 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-4eybkg72\main.py", line 13
+    if a[left]=minval:
+       ^^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #11 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-5icwnul9\main.py", line 13
+    if a[left]=minval:
+       ^^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?

@@ -1,0 +1,40 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-5k2cs03i\main.py", line 16, in <module>
+    tim(a)
+  File "C:\Users\PC\AppData\Local\Temp\py-run-5k2cs03i\main.py", line 8, in tim
+    maxcnt=-inf
+            ^^^
+NameError: name 'inf' is not defined. Did you mean: 'int'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-a9t0qnax\main.py", line 16, in <module>
+    tim(a)
+  File "C:\Users\PC\AppData\Local\Temp\py-run-a9t0qnax\main.py", line 8, in tim
+    maxcnt=-inf
+            ^^^
+NameError: name 'inf' is not defined. Did you mean: 'int'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-mv50y9_u\main.py", line 16, in <module>
+    tim(a)
+  File "C:\Users\PC\AppData\Local\Temp\py-run-mv50y9_u\main.py", line 8, in tim
+    maxcnt=-inf
+            ^^^
+NameError: name 'inf' is not defined. Did you mean: 'int'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-skohi4b9\main.py", line 16, in <module>
+    tim(a)
+  File "C:\Users\PC\AppData\Local\Temp\py-run-skohi4b9\main.py", line 8, in tim
+    maxcnt=-inf
+            ^^^
+NameError: name 'inf' is not defined. Did you mean: 'int'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-nvoge5jh\main.py", line 16, in <module>
+    tim(a)
+  File "C:\Users\PC\AppData\Local\Temp\py-run-nvoge5jh\main.py", line 8, in tim
+    maxcnt=-inf
+            ^^^
+NameError: name 'inf' is not defined. Did you mean: 'int'?

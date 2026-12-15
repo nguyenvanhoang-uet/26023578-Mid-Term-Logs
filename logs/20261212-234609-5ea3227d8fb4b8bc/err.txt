@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-12uh7lfd\main.py", line 13, in <module>
+    if (ngto[i]):
+        ^^^^
+NameError: name 'ngto' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-lduxojox\main.py", line 13, in <module>
+    if (ngto[i]):
+        ^^^^
+NameError: name 'ngto' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-mijq27_v\main.py", line 13, in <module>
+    if (ngto[i]):
+        ^^^^
+NameError: name 'ngto' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-8u75y34n\main.py", line 13, in <module>
+    if (ngto[i]):
+        ^^^^
+NameError: name 'ngto' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-3bj1jomm\main.py", line 13, in <module>
+    if (ngto[i]):
+        ^^^^
+NameError: name 'ngto' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-1pwf97ma\main.py", line 13, in <module>
+    if (ngto[i]):
+        ^^^^
+NameError: name 'ngto' is not defined

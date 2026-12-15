@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-h5345pgx\main.py", line 2
+    if a<0 or b<0 c<0:
+                  ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-dfekui3a\main.py", line 2
+    if a<0 or b<0 c<0:
+                  ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-xsrcy0r2\main.py", line 2
+    if a<0 or b<0 c<0:
+                  ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-oyhn_f0n\main.py", line 2
+    if a<0 or b<0 c<0:
+                  ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-8x4un_8_\main.py", line 2
+    if a<0 or b<0 c<0:
+                  ^
+SyntaxError: invalid syntax

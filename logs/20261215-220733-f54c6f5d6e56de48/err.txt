@@ -1,0 +1,21 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-9w1pt3ee\main.py", line 8, in <module>
+    print(*(b.sort()))
+TypeError: print() argument after * must be an iterable, not NoneType
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-xhi53dv1\main.py", line 8, in <module>
+    print(*(b.sort()))
+TypeError: print() argument after * must be an iterable, not NoneType
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-bwwac6u2\main.py", line 8, in <module>
+    print(*(b.sort()))
+TypeError: print() argument after * must be an iterable, not NoneType
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-pb1rekuk\main.py", line 1, in <module>
+    n= int(input())
+       ^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '79 38 50 89 14 -27 -85 85 -57 -77 -6 74 37 -23 16 24 -27 44 68 -27 83 -28 49 71 -46 -13 -98 -1 -29 50 -26 46 29 -91 84 -84 -8 -60 -35 77 -29 -78 -72 -90 61 37 85 -35 77 -16 -4 2 -72 -55 -87 31 71 75 

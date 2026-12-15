@@ -1,0 +1,6 @@
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-bul2z3jy\main.py", line 6, in <module>
+    a=list(map(int,input().split()))
+                   ^^^^^^^
+EOFError: EOF when reading a line

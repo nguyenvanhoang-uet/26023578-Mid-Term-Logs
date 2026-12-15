@@ -38,3 +38,19 @@ Calculated age is negative (-2)!
 {'name': 'Nguyen Dinh Bac', 'age': 22}
 === #20 ===
 Calculated age is negative (-2)!
+=== #21 ===
+{'name': 'Nguyen Van A', 'age': 9}
+=== #22 ===
+{'name': 'Donald Trump', 'age': 74}
+=== #23 ===
+{'name': 'Nguyen Dinh Bac', 'age': 22}
+=== #24 ===
+Calculated age is negative (-2)!
+=== #25 ===
+{'name': 'Nguyen Van A', 'age': 9}
+=== #26 ===
+{'name': 'Donald Trump', 'age': 74}
+=== #27 ===
+{'name': 'Nguyen Dinh Bac', 'age': 22}
+=== #28 ===
+Calculated age is negative (-2)!

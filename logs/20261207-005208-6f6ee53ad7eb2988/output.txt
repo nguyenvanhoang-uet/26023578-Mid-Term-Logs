@@ -28,3 +28,13 @@
 {'positives': 1, 'negatives': 0, 'zeros': 0}
 === #15 ===
 {'positives': 2, 'negatives': 2, 'zeros': 0}
+=== #16 ===
+{'positives': 2, 'negatives': 2, 'zeros': 3}
+=== #17 ===
+{'positives': 0, 'negatives': 0, 'zeros': 3}
+=== #18 ===
+{'positives': 0, 'negatives': 3, 'zeros': 0}
+=== #19 ===
+{'positives': 1, 'negatives': 0, 'zeros': 0}
+=== #20 ===
+{'positives': 2, 'negatives': 2, 'zeros': 0}

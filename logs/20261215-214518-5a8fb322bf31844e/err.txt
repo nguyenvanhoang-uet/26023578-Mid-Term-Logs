@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-o_js01vl\main.py", line 7, in <module>
+    while (right-left+1==len(key)) and (sc==key):
+                 ^^^^
+NameError: name 'left' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-838zx3wd\main.py", line 7, in <module>
+    while (right-left+1==len(key)) and (sc==key):
+                 ^^^^
+NameError: name 'left' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-ujypedyk\main.py", line 7, in <module>
+    while (right-left+1==len(key)) and (sc==key):
+                 ^^^^
+NameError: name 'left' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-zj5cqf2c\main.py", line 7, in <module>
+    while (right-left+1==len(key)) and (sc==key):
+                 ^^^^
+NameError: name 'left' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-fjne2dz0\main.py", line 7, in <module>
+    while (right-left+1==len(key)) and (sc==key):
+                 ^^^^
+NameError: name 'left' is not defined
