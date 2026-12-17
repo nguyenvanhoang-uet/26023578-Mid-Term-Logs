@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-nfeahxzv\main.py", line 2, in <module>
+    for i in range(len(s)-1):
+                       ^
+NameError: name 's' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-cyh3rbjg\main.py", line 2, in <module>
+    for i in range(len(s)-1):
+                       ^
+NameError: name 's' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-an5oi_k0\main.py", line 2, in <module>
+    for i in range(len(s)-1):
+                       ^
+NameError: name 's' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-w03o85f3\main.py", line 2, in <module>
+    for i in range(len(s)-1):
+                       ^
+NameError: name 's' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-ol38lqt9\main.py", line 2, in <module>
+    for i in range(len(s)-1):
+                       ^
+NameError: name 's' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-jyyxysrs\main.py", line 2, in <module>
+    for i in range(len(s)-1):
+                       ^
+NameError: name 's' is not defined

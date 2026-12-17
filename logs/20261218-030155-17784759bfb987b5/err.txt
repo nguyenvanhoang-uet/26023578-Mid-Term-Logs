@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-ga82bdxy\main.py", line 12, in <module>
+    print(check(s))
+          ^^^^^^^^
+  File "C:\Users\PC\AppData\Local\Temp\py-run-ga82bdxy\main.py", line 8, in check
+    if not stack or stack.pop() != m[char]:
+                                     ^^^^
+NameError: name 'char' is not defined. Did you mean: 'chr'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-jnr4s6b0\main.py", line 12, in <module>
+    print(check(s))
+          ^^^^^^^^
+  File "C:\Users\PC\AppData\Local\Temp\py-run-jnr4s6b0\main.py", line 8, in check
+    if not stack or stack.pop() != m[char]:
+                                     ^^^^
+NameError: name 'char' is not defined. Did you mean: 'chr'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-000mc0k0\main.py", line 12, in <module>
+    print(check(s))
+          ^^^^^^^^
+  File "C:\Users\PC\AppData\Local\Temp\py-run-000mc0k0\main.py", line 8, in check
+    if not stack or stack.pop() != m[char]:
+                                     ^^^^
+NameError: name 'char' is not defined. Did you mean: 'chr'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-brjhu19h\main.py", line 12, in <module>
+    print(check(s))
+          ^^^^^^^^
+  File "C:\Users\PC\AppData\Local\Temp\py-run-brjhu19h\main.py", line 8, in check
+    if not stack or stack.pop() != m[char]:
+                                     ^^^^
+NameError: name 'char' is not defined. Did you mean: 'chr'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-hrjj59hi\main.py", line 12, in <module>
+    print(check(s))
+          ^^^^^^^^
+  File "C:\Users\PC\AppData\Local\Temp\py-run-hrjj59hi\main.py", line 8, in check
+    if not stack or stack.pop() != m[char]:
+                                     ^^^^
+NameError: name 'char' is not defined. Did you mean: 'chr'?

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-nnjph5v_\main.py", line 8
+    elif num=can:
+         ^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #2 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-7xfpnojg\main.py", line 8
+    elif num=can:
+         ^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #3 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-eovkwiei\main.py", line 8
+    elif num=can:
+         ^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #4 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-hqd6jp3b\main.py", line 8
+    elif num=can:
+         ^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #5 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-tlmn4t38\main.py", line 8
+    elif num=can:
+         ^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
