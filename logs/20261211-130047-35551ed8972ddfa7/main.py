@@ -1,6 +1,0 @@
-name=input().strip()
-sinh_nhat=input().strip()
-current_year=int(input())
-tuoi=sinh_nhat[5::]
-if (current_year-int(tuoi)) <0:
-  print (f"Calculated age is negative {current_year-int(tuoi)}!")

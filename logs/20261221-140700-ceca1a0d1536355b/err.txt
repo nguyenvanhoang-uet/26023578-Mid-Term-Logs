@@ -1,0 +1,9 @@
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Temp\py-run-gxamb6rq\main.py", line 19, in <module>
+    print(classifyNumber(n))
+          ^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\AppData\Local\Temp\py-run-gxamb6rq\main.py", line 3, in classifyNumber
+    for i in range(1,int(n**0.5)+1):
+                     ^^^^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'complex'

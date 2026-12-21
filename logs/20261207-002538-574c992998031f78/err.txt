@@ -1,6 +1,0 @@
-=== #2 ===
-Traceback (most recent call last):
-  File "C:\Users\PC\AppData\Local\Temp\py-run-fe27nsig\main.py", line 7, in <module>
-    b.append(a[i])
-               ^
-NameError: name 'i' is not defined. Did you mean: 'id'?

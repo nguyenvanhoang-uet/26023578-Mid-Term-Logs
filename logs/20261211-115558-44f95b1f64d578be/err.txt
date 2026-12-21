@@ -1,6 +1,0 @@
-=== #5 ===
-Traceback (most recent call last):
-  File "C:\Users\PC\AppData\Local\Temp\py-run-fm7azp0p\main.py", line 13, in <module>
-    print(sorted(chung))
-                 ^^^^^
-NameError: name 'chung' is not defined

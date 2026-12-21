@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-2v4ll4se\main.py", line 8
+    if flag=False:
+       ^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #2 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-ee7cc52z\main.py", line 8
+    if flag=False:
+       ^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #3 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-qfipfhqc\main.py", line 8
+    if flag=False:
+       ^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #4 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-c9qfu4kr\main.py", line 8
+    if flag=False:
+       ^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #5 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-wozx3ij5\main.py", line 8
+    if flag=False:
+       ^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #6 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-mfkjzo9z\main.py", line 8
+    if flag=False:
+       ^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #7 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-rqkoxl_3\main.py", line 8
+    if flag=False:
+       ^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #8 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-ec65menl\main.py", line 8
+    if flag=False:
+       ^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #9 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-_r4agldp\main.py", line 8
+    if flag=False:
+       ^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #10 ===
+  File "C:\Users\PC\AppData\Local\Temp\py-run-wx7ptkla\main.py", line 8
+    if flag=False:
+       ^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?

@@ -1,6 +1,0 @@
-=== #5 ===
-Traceback (most recent call last):
-  File "C:\Users\PC\AppData\Local\Temp\py-run-fsh_6a30\main.py", line 2, in <module>
-    b=set(map(int,input().split()))
-                  ^^^^^^^
-EOFError: EOF when reading a line
